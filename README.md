@@ -22,12 +22,13 @@ Each chapter notebook mirrors the code from that chapter:
 - `ftwp_chapter_02.ipynb` — two-state economy and static arbitrage
 - `ftwp_chapter_03.ipynb` — three-state economy and incomplete markets
 - `ftwp_chapter_04.ipynb` — preferences, utility, and consumption-based asset pricing
-- `ftwp_chapter_05.ipynb` — dynamic models, binomial trees, and option pricing
-- `ftwp_chapter_06.ipynb` — Monte Carlo methods and more advanced pricing examples
+- `ftwp_chapter_05.ipynb` — static economies with many states and Monte Carlo
+- `ftwp_chapter_06.ipynb` — dynamic models, binomial trees, and option pricing
 
 To get started, open a notebook in Google Colab or your preferred Jupyter environment, run the cells from top to bottom, and compare the results with the corresponding chapters and slide decks.
 
-It is often convenient, to install the "Open in Colab" Chrome extension which lets you open notebooks in Colab directly from the GitHub repository.
+The "Open in Colab" Chrome extension can open notebooks in Colab directly
+from the GitHub repository.
 
 ## Disclaimer
 
@@ -41,5 +42,4 @@ Some examples may reference third‑party libraries, datasets, services, or APIs
 - Linktree: https://linktr.ee/dyjh
 - CPF Program: https://python-for-finance.com
 - The AI Engineer: https://theaiengineer.dev
-- The Crypto Engineer: https://thecryptoengineer.dex
-
+- The Crypto Engineer: https://thecryptoengineer.dev
